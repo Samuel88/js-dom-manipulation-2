@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- CSS Bootstrap 5.3.8 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        crossorigin="anonymous" />
+</head>
+
+<body>
+
+    <div class="container my-5">
+        <h2 class="mb-4">Crea il tuo personaggio</h2>
+
+        <form id="character-form" class="row g-3">
+            <!-- Nome -->
+            <div class="col-md-6">
+                <label for="name" class="form-label">Nome</label>
+                <input type="text" id="name" class="form-control" required />
+            </div>
+
+            <!-- Razza -->
+            <div class="col-md-6">
+                <label for="race" class="form-label">Razza</label>
+                <select id="race" class="form-select">
+                    <option value="human">Umano</option>
+                    <option value="elf">Elfo</option>
+                    <option value="dwarf">Nano</option>
+                    <option value="ogre">Orco</option>
+                </select>
+            </div>
+
+            <!-- Pulsante submit -->
+            <div class="col-12">
+                <button type="submit" class="btn btn-success">
+                    Genera scheda
+                </button>
+            </div>
+        </form>
+
+        <!-- Output nascosto: d-none -->
+        <div id="character-card" class="card mt-4 d-none">
+            <div class="card-body">
+                <h3 class="card-title" id="char-name"></h3>
+                <p class="card-text mb-1">
+                    <strong>Razza:</strong> <span id="char-race"></span>
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- JS Bootstrap 5.3.8 (Bundle con Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+    <script src="./scripts/index2.js"></script>
+</body>
+
+</html>
